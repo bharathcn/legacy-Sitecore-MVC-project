@@ -1,0 +1,7 @@
+@model Sitecore.Data.Items.Item
+<ul>
+    @foreach (var child in Model.Children)
+    {
+        <li><a href="#">@child.DisplayName</a></li>
+    }
+</ul>

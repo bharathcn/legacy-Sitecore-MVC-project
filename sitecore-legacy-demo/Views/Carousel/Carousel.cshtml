@@ -1,0 +1,11 @@
+@model CarouselModel
+<div class="carousel">
+    @foreach (var item in Model.Items)
+    {
+        <div class="slide">
+            <img src="@item.ImageUrl" alt="@item.Title" />
+            <h3>@item.Title</h3>
+            <p>@item.Description</p>
+        </div>
+    }
+</div>
